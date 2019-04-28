@@ -16,8 +16,7 @@ To know more about it, go [here](https://github.com/reSHARMA/LLVM-IR-Plus-Plus/w
 * [Abstracted statements](https://github.com/reSHARMA/LLVM-IR-Plus-Plus/wiki/Abstracted-Instructions)
   * [Assignments](https://github.com/reSHARMA/LLVM-IR-Plus-Plus/wiki/Abstracted-Instructions#assignment)
   * [Calls](https://github.com/reSHARMA/LLVM-IR-Plus-Plus/wiki/Abstracted-Instructions#calls)
-* Expressions
-  * Design
-  * How to use?
-* Demo: Implementing demand driven alias analysis
+* [Expressions](https://github.com/reSHARMA/LLVM-IR-Plus-Plus/wiki/Expressions)
+  * [Design](https://github.com/reSHARMA/LLVM-IR-Plus-Plus/wiki/Expressions#design)
+* [Demo: Implementing demand driven alias analysis](https://github.com/reSHARMA/VFCR)
 
