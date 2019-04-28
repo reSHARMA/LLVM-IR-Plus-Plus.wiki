@@ -13,9 +13,9 @@ To know more about it, go [here](https://github.com/reSHARMA/LLVM-IR-Plus-Plus/w
 * [GRCfg Nodes](https://github.com/reSHARMA/LLVM-IR-Plus-Plus/wiki/GRCfg-Nodes)
   * [Design](https://github.com/reSHARMA/LLVM-IR-Plus-Plus/wiki/GRCfg-Nodes#design)
   * [How to use?](https://github.com/reSHARMA/LLVM-IR-Plus-Plus/wiki/GRCfg-Nodes#how-to-use)
-* Abstracted statements
-  * Assignments
-  * Calls
+* [Abstracted statements](https://github.com/reSHARMA/LLVM-IR-Plus-Plus/wiki/Abstracted-Instructions)
+  * [Assignments](https://github.com/reSHARMA/LLVM-IR-Plus-Plus/wiki/Abstracted-Instructions#assignment)
+  * [Calls](https://github.com/reSHARMA/LLVM-IR-Plus-Plus/wiki/Abstracted-Instructions#calls)
 * Expressions
   * Design
   * How to use?
