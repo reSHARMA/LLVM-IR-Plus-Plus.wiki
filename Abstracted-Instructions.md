@@ -10,7 +10,7 @@ These statement are abstracted to `Expression *LHS, *RHS`.
 
 ## Calls
 
-Calls are further divided into direct, indirect, virtual and intrinsic calls.
+Calls are further divided into direct, indirect, virtual and intrinsic calls.   
 Todo: Handle indirect calls
 
 `CallType callType` can be either of direct / indirect / virtual / intrinsic   
